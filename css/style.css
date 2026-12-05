@@ -1,0 +1,161 @@
+html {
+    scroll-behavior: smooth;
+    /* cuộn mượt khi bấm "Jump to the Top" (cần cho bước 7) */
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* 1 cột */
+    gap: 10px;
+    /* 10px giữa hàng và cột */
+}
+
+figure {
+    border: 3px solid black;
+    /* cần có viền để bước 8 đổi màu viền */
+    background-color: lightyellow;
+    /* màu sáng (bảng màu mặc định là sáng) */
+}
+
+img {
+    width: 100%;
+}
+
+@media (min-width: 772px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+        /* 2 cột bằng nhau */
+    }
+
+    figure {
+        border-radius: 50%;
+        /* bo tròn thành hình tròn */
+    }
+
+    figure:last-child {
+        grid-column: span 2;
+        /* figure cuối chiếm cả 2 cột */
+    }
+}
+
+@media (min-width: 992px) {
+    figure:nth-child(3n) {
+        grid-column: span 2;
+        /* mỗi figure thứ 3 chiếm 2 cột */
+    }
+
+    figure {
+        border-radius: 0;
+        /* bỏ bo tròn */
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+        /* tắt cuộn mượt */
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    figure {
+        background-color: #333;
+        /* màu tối */
+        color: #FFD700;
+        /* chữ sáng, ví dụ yellow */
+        border-color: black;
+        /* black */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+main {
+    border: 5px #000 solid;
+    margin: 10px;
+}
+ */
+/* 
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+}
+ */
+/* img{
+    width: 200px;
+    height: 200px;
+    padding: 5px;
+} */
+
+/* .child {
+    position: relative;
+    display: inline-block;
+    border: 5px black solid;
+    margin: 5px;
+    border-radius: 5px;
+} */
+
+/* 
+
+.label {
+    display: none;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+} */
+/* 
+.button {
+    display: inline-block;
+    border: 2px solid #000;
+    padding: 5px;
+    border-radius: 25px;
+}
+ */
+/* 
+.button:hover {
+    background-color:#fff;
+} */
+
+/* 
+footer {
+    display: flex;
+    justify-content: center;
+} */
+
+/* 
+header {
+    border-radius: 5px;
+    border: 5px #000 solid;
+    margin: 10px;
+} */
+
+/* 
+.label {
+    display: none;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+} */
+/* 
+.child:hover .label {
+    display: block;
+} */
